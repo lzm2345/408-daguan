@@ -48,9 +48,9 @@ def main():
             ]
             lines.append("| " + " | ".join(cells) + " |")
         lines.append("")
-    Path("docs/topics.md").write_text("\n".join(lines), "utf8", newline="\n")
+    Path("使用说明/各册页码.md").write_text("\n".join(lines), "utf8", newline="\n")
     with pymupdf.open("output/pdf/408大观·无答案版.pdf") as pdf:
-        pdf[0].get_pixmap().save("docs/contents.png")
+        pdf[0].get_pixmap().save("使用说明/四科目录.png")
 
 
 if __name__ == "__main__":

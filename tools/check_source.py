@@ -30,7 +30,7 @@ def check_links():
     for path in [
         ROOT / "README.md",
         ROOT / "CONTRIBUTING.md",
-        *(ROOT / "docs").glob("*.md"),
+        *(ROOT / "使用说明").glob("*.md"),
     ]:
         for url in re.findall(r"\]\(([^)]+)\)", path.read_text("utf8")):
             if not url.startswith(("https://", "http://", "#")):

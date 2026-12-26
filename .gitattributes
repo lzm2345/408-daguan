@@ -1,2 +1,4 @@
 * text=auto eol=lf
 *.png binary
+*.pdf binary
+/使用说明/逐题索引.csv -text whitespace=cr-at-eol

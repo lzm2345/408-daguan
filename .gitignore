@@ -9,6 +9,7 @@ __pycache__/
 .ruff_cache/
 .pytest_cache/
 *.pdf
+!/成品/*.pdf
 *.zip
 *.log
 *.ttf
