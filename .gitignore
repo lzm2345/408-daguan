@@ -1,0 +1,22 @@
+# 下载的题源和可重新生成的内容
+/sources/
+/tmp/
+/output/
+/dist/
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+*.pdf
+*.zip
+*.log
+*.ttf
+*.ttc
+*.otf
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
